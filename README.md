@@ -250,6 +250,12 @@ Un unico file `.env` nella radice del progetto serve sia il frontend (Vite) sia 
 - **Backend → Render:** configurazione in `render.yaml`. Impostare `MONGODB_URI`,
   `JWT_SECRET` e le variabili Google/AI come *secret* nel pannello Render.
 
+## 🌐 Demo online
+
+<p align="center"><img src="docs/live-preview.jpg" alt="Cattura attuale di https://inbox-ai-client-gamma.vercel.app" width="900"></p>
+
+<p align="center"><sub>Cattura attuale di https://inbox-ai-client-gamma.vercel.app (12/2026)</sub></p>
+
 ## 🧩 Architettura e UML
 
 > Diagrammi in [Mermaid](https://mermaid.js.org), ricavati dal codice (schema e dipendenze) e renderizzati direttamente da GitHub.
