@@ -8,6 +8,9 @@
   ![UI](https://img.shields.io/badge/lingua-Italiano-D4A373)
 </div>
 
+> 🇬🇧 **TL;DR:** B2B SaaS that reads your company inbox with AI: it classifies incoming mail, drafts replies, surfaces sales opportunities and automates repetitive back-office work, while keeping a human in the loop for critical steps. React + Node.js + MongoDB. **[▶ Live demo](https://inbox-ai-client-gamma.vercel.app)**
+
+
 > Inbox AI non è un chatbot. È un sistema che comprende le comunicazioni aziendali,
 > automatizza i processi ripetitivi e mantiene il **controllo umano** nei passaggi critici.
 
@@ -251,3 +254,15 @@ Un unico file `.env` nella radice del progetto serve sia il frontend (Vite) sia 
 
 Software **proprietario — tutti i diritti riservati**. Vedi [LICENSE](LICENSE).
 Proprietario: **Kallebe Gallo**.
+
+---
+
+<div align="center">
+
+**Built by [Kallebe Gallo](https://github.com/kallebesiqueira-dev)** · Full-Stack AI Engineer · co-founder of [CTRL Agency](https://ctrlagency.dev)
+
+If you find this project useful, please ⭐ **star the repo** and [**follow me on GitHub**](https://github.com/kallebesiqueira-dev) for more.
+
+[Portfolio](https://kallebegallo.ctrlagency.dev) · [LinkedIn](https://www.linkedin.com/in/kallebe-gallo-a55b01211) · [Email](mailto:kallebesiqueira@gmail.com)
+
+</div>
