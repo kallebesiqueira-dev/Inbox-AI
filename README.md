@@ -250,6 +250,41 @@ Un unico file `.env` nella radice del progetto serve sia il frontend (Vite) sia 
 - **Backend → Render:** configurazione in `render.yaml`. Impostare `MONGODB_URI`,
   `JWT_SECRET` e le variabili Google/AI come *secret* nel pannello Render.
 
+## 🧩 Architettura e UML
+
+> Diagrammi in [Mermaid](https://mermaid.js.org), ricavati dal codice (schema e dipendenze) e renderizzati direttamente da GitHub.
+
+### Architettura
+
+```mermaid
+flowchart LR
+    U([Back office]) --> FE[React + React Query]
+    FE -->|REST + JWT cookie| API[Express<br/>helmet · rate-limit · zod]
+    API --> DB[(MongoDB / Mongoose)]
+    API --> GM[Gmail API<br/>Google OAuth]
+    API --> AI[Livello AI astratto<br/>classificazione · bozze]
+    API --> ML[Nodemailer]
+    API --> ST[Stripe]
+```
+
+### Modello dati (ER)
+
+```mermaid
+erDiagram
+    User ||--o{ Approvazione : "richiede"
+    User ||--o{ Offerta : "emette"
+    User ||--o{ Opportunita : "gestisce"
+    Contatore {
+        string chiave
+        int valore
+    }
+    RevokedToken {
+        string jti
+        date expiresAt
+    }
+```
+
+
 ## Licenza
 
 Software **proprietario — tutti i diritti riservati**. Vedi [LICENSE](LICENSE).
